@@ -178,3 +178,172 @@ The whole book is held by one purpose, peace. From Bodhidharma to Eisai to Sen n
 - Pictures are fine yet made small, and the first screen opens first (see chapter 8)
 
 ### 4.2 The order of reading
+
+1. The cover: the title, the subtitle “Whisking Tea, Seeking Flavour”, and Xiao Xi's opening, 「我是River 小浠」
+2. The author's words — here only, in the *ichi-go ichi-e* version, signed — Clare
+3. The history of tea around the world and the stories of its figures, opened to be read
+4. Song whisked tea, Japanese matcha, and the utensils, hand-drawn and opened one by one
+5. The composite animated picture of harmony, respect, purity and tranquillity; the tea room and its architecture, folded and unfolded
+6. The Book of Tea Ways Around the World, and the films of the tea way, Japan last
+7. The tenth chapter, the matcha season: the three chosen posters and this month's events
+8. The maps, last: each region folded, opened to find a shop
+9. The close: the original passage, the thanks, and the copyright footer
+
+### 4.3 Rules of interaction
+
+- What opens — a figure, a utensil, a building — unfolds when touched and folds again at another touch; unfolding never leaves the page and never loses the reader's place
+- Folded sections rest closed by default, their headings making clear what lies within; the maps, the large tea-room pictures and the metro maps are all alike in this
+- The language switch rests in a fixed place on the page, and changing language leaves the reader in the same chapter
+- On a phone the book is read one-handed: no words spilling over, no picture cropped at its edge, every fold easy to touch
+
+## 5. Data specification
+
+### 5.1 Fields for a shop
+
+| Field | Meaning |
+| --- | --- |
+| Shop name | The official form; never renamed |
+| City / region | Named by place, no contrast label |
+| Address | Entered once checked; marked to follow |
+| Standing | Open / closed / place no longer exists |
+| Blog address | Only when found; else left blank |
+| Image | Only when found; source noted |
+| Source | Blog, page or map list |
+| Date checked | Last confirmed open |
+
+- A shop whose standing is not “open” appears neither in search results nor among the maps' recommendations
+- A shop whose address is still to follow may be included, but must be marked as such and never dressed as complete
+
+### 5.2 Fields for an event — the matcha season
+
+| Field | Meaning |
+| --- | --- |
+| Event name | The official name, as written |
+| Dates | First and last day, in full |
+| Place | City and venue |
+| Substance | What it is, in one sentence |
+| Source link | Official or checkable origin |
+| Date checked | The day it was checked |
+| Illustration | Hand-drawn, marked as such |
+
+- Where date, place or source is missing, the event is not listed; what cannot be found is not used, and nothing is invented
+- An event that has ended is removed from the month's list; no stale news is left to mislead the reader
+- Official photographs are not used, and an illustration never passes itself off as a photograph of the scene
+
+### 5.3 Keeping the data
+
+- The original manuscripts (md) are not public; what is public is the introduction page and the picture-book web pages, and nothing private is written into a public page
+- Large pastes for deployment are done in batches: pasted in parts, each part saved, deployed once before the rest is pasted — never everything pasted before anything is saved
+- The author's cloud space is not used to pass files, and large files are not relayed through the assistant
+
+## 6. Content and evidence
+
+### 6.1 Grades of evidence
+
+- Confirmed: a checkable source exists, and it is written as it stands
+- Tradition, or a later account: it must be marked “it is said”, never written as settled
+- Inference: marked as inference, never spoken of as fact
+- No evidence: it is said plainly that there is none, or it is not written; no answering ahead of the evidence, no filling with imagination
+
+### 6.2 The tea history of Jingshan — as corrected
+
+- Dōgen visited Ruyan at Jingshan around 1224; it is not that he practised Zen at Jingshan in 1223
+- That Enni studied under Wuzhun Shifan at Jingshan can be confirmed; of the tea seed one may say only that he brought it back from Song — it cannot be shown to be Jingshan seed, and there is no evidence he brought back the Jingshan tea banquet
+- That Nanpo Shōmyō transmitted the tea stand, and that Shinchi Kakushin transmitted miso, are later accounts and are marked “it is said”
+
+### 6.3 Lines not to be crossed in writing
+
+- Places are named by their names, without China/Taiwan contrast labels; Professor Wang is written with Hangzhou
+- No competitor is attacked, and no other product or shop disparaged
+- No price, link, address, blog address, image or rating is invented
+- Nothing private of the author's — birthday, birth chart, address, telephone and the like — is written into public content
+
+## 7. The monthly renewal — the matcha season
+
+Once at the start of each month, the matcha-season chapter alone is renewed and the other chapters are left undisturbed.
+
+1. Check: find the month's overseas matcha-season events and verify each in turn — name, dates, place, source link
+2. Choose: only what has date, place and source complete is taken; what cannot be found, has ended, or rests on an unreliable source is not
+3. Write: fill the fields of 5.2, keeping the picture book's narrative voice and never writing a press release
+4. Illustrate: official photographs are not used; where a scene is needed, a hand-drawn illustration is made, marked as such, and placed only with the author's consent
+5. Publish: renew at the original public address, the address unchanged; before publishing, the author's consent is obtained
+6. Verify: open the public link itself and confirm the new events and illustration are truly in the public version before reporting completion; before that opening and checking, no claim of synchronisation is made
+7. Clear: last month's ended events are removed, and no stale news remains
+
+## 8. Non-functional requirements
+
+### 8.1 Speed
+
+- Speed is a hard requirement: pictures compressed and loaded lazily, as the reader scrolls to them; the first screen opens first and does not wait for every picture in the book
+- Folded large pictures do not load their unfolded content by default; it loads when opened
+- Animation — the slow fall of cherry blossom — never slows the reading, never flickers, and makes no sound
+
+### 8.2 Layout and compatibility
+
+- The phone comes first: no words spilling over, no picture cropped at its edge, folds and the language switch easy to use
+- After a change among the seven languages the layout holds, and long strings do not burst their buttons
+- The public address does not change over the long term, and old share links keep working
+
+### 8.3 Being found
+
+- The GitHub introduction page and the picture book's public pages can be taken up by search engines: title, description, sitemap and robots all complete
+- The three sites — matcha, Jingfang and AIGP — link to one another in their footers, so a reader can find each from the others
+- Whether a search engine has in fact taken a page up is settled by an actual query; what has not been taken up is never claimed as taken up
+
+## 9. Acceptance checklist
+
+### 9.1 Settled decisions, held fast
+
+- [ ] The public address is unchanged and old links open
+- [ ] Xiao Xi opens with 「我是River 小浠」, and nowhere in the book calls herself a mascot
+- [ ] Xiao Xi has a round face and large eyes, a matcha-green leaf in her hair, modern dress, and a proper bamboo chasen in hand
+- [ ] The closing passage 「茶，是请人坐下」 stands character for character unchanged
+- [ ] The author's words appear at the opening only, signed — Clare; the footer reads Copyright@ Chen Yu, Chu
+- [ ] Places are named by their names, without China/Taiwan contrast labels; Wang Xufeng is Professor Wang
+- [ ] History comes first and the maps last, and every regional map can be folded
+
+### 9.2 Content
+
+- [ ] The history of tea around the world includes Iran, Turkey, Ireland, Sri Lanka, the süütei tsai of Mongolia, and the Silk Road / Tea Horse Road
+- [ ] The steps of Song whisked tea are complete and written apart from Japanese matcha; the utensils are hand-drawn and open one by one, Song and Japanese apart
+- [ ] Harmony, respect, purity and tranquillity stand in one composite animated picture, shown whole and uncropped
+- [ ] In The Book of Tea Ways Around the World, *Gold Leaf* and Professor Wang's books are kept apart, and the books of Iran, Turkey and Ireland are all present
+- [ ] Among the films Japan comes last with *Every Day a Good Day* alone; there is only one film of Sen no Rikyū
+- [ ] The matcha season holds three chosen posters numbered 1, 2 and 3, divided between Back to 2021 and Looking to the Future
+- [ ] The tea history of Jingshan follows the corrected account of 6.2, and tradition is marked “it is said”
+
+### 9.3 Data and renewal
+
+- [ ] Shop fields are complete, blog links filled in only when found, and closed shops absent from every recommendation
+- [ ] The LINE bot's 707 shops — Taiwan, Hong Kong and Macau — answer normally, and its deployment address is unchanged
+- [ ] Matcha-season events carry date, place and source complete, with no ended event remaining and no official photograph passed off as the book's own
+- [ ] After the monthly renewal, the public link itself is opened and checked before completion is reported
+
+### 9.4 Non-functional
+
+- [ ] The first screen opens first; pictures are compressed and lazily loaded; cherry blossom falls slowly, soundless and unflickering
+- [ ] The seven languages change completely and the layout holds
+- [ ] On a phone, no words spill over, no picture is cropped at its edge, and every fold is easy to touch
+
+## 10. Out of scope
+
+- No commerce, nothing sold, no coin issued; the picture book carries no transaction
+- The original manuscripts (md) and the LINE bot's back office are not public; what is public is the introduction page and the picture-book web pages
+- No message or post is sent out on the author's behalf, and no revision is published without her consent
+- Nothing of the author's is deleted; deletion requires her explicit consent and reaches only the scope she names
+- Nothing private of the author's is written into public content
+
+## Appendix: the five-part framework and this specification
+
+Set against this product are the five parts of the framework — needs analysis, PRD writing, agent design, project practice and product thinking — with only the place of the corresponding evidence shown. No score is given by the author to herself, and where there is no evidence, no mark is given.
+
+| Framework | What it means for the matcha picture book | Where the evidence stands |
+| --- | --- | --- |
+| Needs analysis | Reading together, threading tea history, checking events, shops still open | Chapter 2 |
+| PRD writing | This specification: functions, screens, data fields, acceptance | Chapters 3–5 and 9 |
+| Agent design | Xiao Xi's guiding narrative, the 707-shop LINE bot, monthly checking | 3.1, 3.13, chapter 7 |
+| Project practice | The web book live in public, seven languages, posters, folded maps | 3.9, 3.11, 3.12 |
+| Product thinking | Peace; an invitation to sit down; places named; drawings for photos | 1.1, 3.9, 6.3 |
+
+- This appendix sets the correspondence out only; it gives no marks and makes no ranking
+- Should a report of capability be made one day, its measures and sources of evidence must be settled afresh; this table is not to be used directly to award marks
